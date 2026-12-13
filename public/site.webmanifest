@@ -1,0 +1,22 @@
+{
+  "name": "Aliplayer",
+  "short_name": "Aliplayer",
+  "description": "Aliplayer IPTV com código 98653: 35.000+ canais, filmes, séries e esportes em 4K H265 sem travamentos. Teste grátis pelo WhatsApp.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1220",
+  "theme_color": "#0B1220",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
