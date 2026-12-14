@@ -47,7 +47,7 @@ export function WhatsAppButton({
   ariaLabel,
 }: Props) {
   const attendant = useAttendant();
-  const resolvedHref = rewriteAttendantUrl(href ?? whatsappUrl(keyword), attendant);
+  const resolvedHref = rewriteAttendantUrl(href ?? whatsappUrl(keyword), attendant, undefined, keyword);
   return (
     <a
       href={resolvedHref}
