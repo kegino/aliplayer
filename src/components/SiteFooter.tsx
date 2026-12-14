@@ -17,7 +17,7 @@ export function SiteFooter() {
               height={40}
               loading="lazy"
               decoding="async"
-              className="size-10 rounded-full ring-2 ring-[#E6DFD3]"
+              className="size-10 transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span>Aliplayer</span>
           </Link>

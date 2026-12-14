@@ -42,12 +42,12 @@ export function SiteHeader() {
         >
           <img
             src="/logo.webp"
-            alt="Logotipo circular Aliplayer"
+            alt="Logo Aliplayer"
             title="Aliplayer Oficial"
             width={40}
             height={40}
             decoding="async"
-            className="size-10 rounded-full ring-2 ring-[#E6DFD3]"
+            className="size-10 transition-transform duration-200 hover:scale-105 drop-shadow-sm"
           />
           <span className="flex items-center gap-2 tracking-tight">
             <span>Aliplayer</span>
