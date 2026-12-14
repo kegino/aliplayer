@@ -1,4 +1,4 @@
-export const SITE_URL = "https://aliplayer.online";
+export const SITE_URL = "https://aliplayer.website";
 export const SITE_NAME = "Aliplayer";
 export const SITE_TAGLINE = "Aliplayer IPTV com código 98653 — 35.000+ canais em 4K";
 

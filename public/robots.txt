@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aliplayer.online/sitemap.xml
+Sitemap: https://aliplayer.website/sitemap.xml
