@@ -21,7 +21,7 @@ function NotFoundComponent() {
   return (
     <div className="flex min-h-dvh items-center justify-center bg-[#FBF9F5] px-4 text-[#132A2E]">
       <div className="max-w-md rounded-3xl border border-[#E6DFD3] bg-white p-10 text-center shadow-[0_14px_36px_-14px_rgba(19,42,46,0.12)]">
-        <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#B45309]">Erro 404</p>
+        <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#92400E]">Erro 404</p>
         <h1 className="mt-3 font-display text-4xl font-bold text-[#132A2E]">
           Página não encontrada
         </h1>

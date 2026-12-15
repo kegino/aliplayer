@@ -51,7 +51,7 @@ export function SiteHeader() {
           />
           <span className="flex items-center gap-2 tracking-tight">
             <span>Aliplayer</span>
-            <span className="hidden sm:inline-flex items-center rounded-full border border-[#D97706]/35 bg-[#D97706]/10 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-[#9A5204]">
+            <span className="hidden sm:inline-flex items-center rounded-full border border-[#D97706]/35 bg-[#B45309]/10 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-[#9A5204]">
               Cód. {ALIPLAYER_CODE}
             </span>
           </span>

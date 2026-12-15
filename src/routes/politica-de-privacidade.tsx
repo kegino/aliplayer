@@ -43,7 +43,7 @@ function PoliticaPage() {
 
       <article className="container-page pb-20">
         <div className="mx-auto max-w-3xl editorial-card rounded-3xl p-8 sm:p-12">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#B45309]">
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#92400E]">
             Transparência & LGPD
           </p>
           <h1 className="mt-3 font-display text-3xl font-bold text-[#132A2E] sm:text-4xl">

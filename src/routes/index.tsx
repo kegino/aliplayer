@@ -202,7 +202,7 @@ function Index() {
               <div className="mt-6 flex items-center gap-4 pt-4 border-t border-[#E6DFD3]">
                 <Link
                   to="/beneficios"
-                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0F4C5C] hover:text-[#B45309] transition-colors"
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0F4C5C] hover:text-[#92400E] transition-colors"
                 >
                   Explorar todos os benefícios <ArrowRight className="size-4" aria-hidden="true" />
                 </Link>
@@ -246,7 +246,7 @@ function Index() {
           <div className="mt-10 text-center">
             <Link
               to="/planos"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0F4C5C] hover:text-[#B45309] transition-colors"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0F4C5C] hover:text-[#92400E] transition-colors"
             >
               Comparar detalhes dos planos Aliplayer <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
@@ -286,7 +286,7 @@ function Index() {
           <div className="mt-10 text-center">
             <Link
               to="/como-funciona"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0F4C5C] hover:text-[#B45309] transition-colors"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0F4C5C] hover:text-[#92400E] transition-colors"
             >
               Ver guia completo de instalação <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
@@ -299,7 +299,7 @@ function Index() {
         <div className="container-page">
           <div className="relative overflow-hidden rounded-[2rem] bg-[#0F4C5C] px-7 py-14 text-center text-[#FBF9F5] shadow-[0_28px_60px_-24px_rgba(15,76,92,0.55)] sm:px-14 sm:py-20">
             <div
-              className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[#D97706]/25 blur-3xl"
+              className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[#B45309]/25 blur-3xl"
               aria-hidden="true"
             />
             <div
@@ -374,7 +374,7 @@ function Index() {
             />
             <Link
               to="/blog"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0F4C5C] hover:text-[#B45309] transition-colors"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0F4C5C] hover:text-[#92400E] transition-colors"
             >
               Ver todos os artigos <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
@@ -401,7 +401,7 @@ function Index() {
                   />
                 </div>
                 <div className="flex flex-1 flex-col p-6">
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#B45309]">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#92400E]">
                     {post.category}
                   </span>
                   <h3 className="mt-2 font-display text-lg font-bold leading-snug text-[#132A2E] group-hover:text-[#0F4C5C] transition-colors">

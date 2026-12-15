@@ -83,7 +83,7 @@ function BlogIndex() {
                 />
               </div>
               <div className="flex flex-1 flex-col p-6">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#B45309]">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#92400E]">
                   {post.category}
                 </span>
                 <h2 className="mt-2 font-display text-lg font-bold leading-snug text-[#132A2E] group-hover:text-[#0F4C5C] transition-colors">

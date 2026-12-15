@@ -26,7 +26,7 @@ export function Breadcrumb({ items }: { items: Crumb[] }) {
                   {item.label}
                 </span>
               )}
-              {!last && <ChevronRight className="size-3.5 text-[#B45309]" aria-hidden="true" />}
+              {!last && <ChevronRight className="size-3.5 text-[#92400E]" aria-hidden="true" />}
             </li>
           );
         })}

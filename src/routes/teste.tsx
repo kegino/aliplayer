@@ -91,7 +91,7 @@ function TestePage() {
           </div>
 
           <aside className="lg:col-span-5 rounded-3xl bg-[#0F4C5C] p-8 sm:p-10 text-[#FBF9F5] shadow-[0_24px_54px_-20px_rgba(15,76,92,0.5)]">
-            <div className="inline-flex items-center gap-2 rounded-full bg-[#D97706] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-white">
+            <div className="inline-flex items-center gap-2 rounded-full bg-[#B45309] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-white">
               <KeyRound className="size-3.5" aria-hidden="true" />
               Código {ALIPLAYER_CODE}
             </div>

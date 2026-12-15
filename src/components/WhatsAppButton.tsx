@@ -20,7 +20,7 @@ const variants = {
   primary:
     "bg-[#0F4C5C] text-white hover:bg-[#0B3C49] shadow-[0_14px_30px_-14px_rgba(15,76,92,0.55)]",
   bronze:
-    "bg-[#D97706] text-white hover:bg-[#B45309] shadow-[0_14px_30px_-14px_rgba(217,119,6,0.5)]",
+    "bg-[#B45309] text-white hover:bg-[#92400E] shadow-[0_14px_30px_-14px_rgba(217,119,6,0.5)]",
   secondary:
     "bg-white text-[#132A2E] border border-[#E6DFD3] hover:bg-[#F2EDE4] hover:border-[#D4C9B8]",
   whatsapp:

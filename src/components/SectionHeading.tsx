@@ -20,11 +20,11 @@ export function SectionHeading({
         <p
           className={cn(
             "inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em]",
-            inverted ? "text-[#FBBF24]" : "text-[#B45309]",
+            inverted ? "text-[#FBBF24]" : "text-[#92400E]",
           )}
         >
           <span
-            className={cn("h-px w-6", inverted ? "bg-[#FBBF24]" : "bg-[#D97706]")}
+            className={cn("h-px w-6", inverted ? "bg-[#FBBF24]" : "bg-[#B45309]")}
             aria-hidden="true"
           />
           {eyebrow}

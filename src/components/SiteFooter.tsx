@@ -35,7 +35,7 @@ export function SiteFooter() {
         </div>
 
         <div className="md:col-span-4">
-          <h2 className="font-display text-xs font-bold tracking-[0.18em] text-[#B45309] uppercase">
+          <h2 className="font-display text-xs font-bold tracking-[0.18em] text-[#92400E] uppercase">
             Navegação
           </h2>
           <ul className="mt-4 grid grid-cols-2 gap-2.5 text-sm text-[#4B6369]">
@@ -49,7 +49,7 @@ export function SiteFooter() {
         </div>
 
         <div className="md:col-span-3">
-          <h2 className="font-display text-xs font-bold tracking-[0.18em] text-[#B45309] uppercase">
+          <h2 className="font-display text-xs font-bold tracking-[0.18em] text-[#92400E] uppercase">
             Institucional
           </h2>
           <ul className="mt-4 space-y-2.5 text-sm text-[#4B6369]">

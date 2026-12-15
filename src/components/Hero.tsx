@@ -8,7 +8,7 @@ export function Hero() {
     <section className="relative overflow-hidden bg-[#FBF9F5] pt-28 pb-16 sm:pt-32 sm:pb-24">
       {/* Subtle Mediterranean warm light radial backdrops */}
       <div
-        className="pointer-events-none absolute -top-24 right-0 -z-0 h-[420px] w-[420px] rounded-full bg-[#D97706]/8 blur-3xl"
+        className="pointer-events-none absolute -top-24 right-0 -z-0 h-[420px] w-[420px] rounded-full bg-[#B45309]/8 blur-3xl"
         aria-hidden="true"
       />
       <div
@@ -20,7 +20,7 @@ export function Hero() {
         {/* Left 6 cols — Editorial Copy & Conversion */}
         <div className="lg:col-span-6">
           <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-[#D97706]/45 bg-white px-4 py-1.5 text-xs font-semibold tracking-wide text-[#9A5204] shadow-[0_6px_18px_-10px_rgba(217,119,6,0.35)]">
-            <span className="size-2 rounded-full bg-[#D97706]" aria-hidden="true" />
+            <span className="size-2 rounded-full bg-[#B45309]" aria-hidden="true" />
             Aliplayer Oficial • Código {ALIPLAYER_CODE} • Teste Grátis
           </div>
 
@@ -94,7 +94,7 @@ export function Hero() {
             <div className="relative -mt-8 mx-4 sm:mx-6 rounded-2xl bg-[#0F4C5C] p-5 text-[#FBF9F5] shadow-[0_20px_44px_-14px_rgba(15,76,92,0.55)] border border-[#2DD4BF]/25">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
-                  <div className="grid size-10 shrink-0 place-items-center rounded-xl bg-[#D97706] text-white">
+                  <div className="grid size-10 shrink-0 place-items-center rounded-xl bg-[#B45309] text-white">
                     <KeyRound className="size-5" aria-hidden="true" />
                   </div>
                   <div>

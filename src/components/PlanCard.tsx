@@ -77,7 +77,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
       )}
     >
       {plan.badge && (
-        <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-[#D97706] px-3.5 py-1 text-xs font-bold text-white shadow-[0_10px_24px_-8px_rgba(217,119,6,0.65)]">
+        <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-[#B45309] px-3.5 py-1 text-xs font-bold text-white shadow-[0_10px_24px_-8px_rgba(217,119,6,0.65)]">
           <Star className="size-3.5 fill-current" aria-hidden="true" />
           {plan.badge}
         </span>
@@ -91,7 +91,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
         <p className={cn("mt-1.5 text-sm font-medium", isFeatured ? "text-[#D5E6EA]" : "text-[#4B6369]")}>
           {plan.period}
         </p>
-        <p className={cn("mt-1 text-xs font-semibold", isFeatured ? "text-[#FBBF24]" : "text-[#B45309]")}>
+        <p className={cn("mt-1 text-xs font-semibold", isFeatured ? "text-[#FBBF24]" : "text-[#92400E]")}>
           {plan.monthlyNote}
         </p>
       </header>

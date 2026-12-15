@@ -125,7 +125,7 @@ function PostPage() {
 
       <header className="container-page">
         <div className="mx-auto max-w-3xl">
-          <span className="inline-flex items-center rounded-full bg-[#D97706]/12 px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#9A5204]">
+          <span className="inline-flex items-center rounded-full bg-[#B45309]/12 px-3 py-1 text-xs font-bold uppercase tracking-wider text-[#9A5204]">
             {post.category}
           </span>
           <h1 className="mt-4 font-display text-3xl font-bold leading-tight text-[#132A2E] sm:text-5xl">
@@ -228,7 +228,7 @@ function PostPage() {
                   />
                 </div>
                 <div className="p-5">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#B45309]">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#92400E]">
                     {p.category}
                   </span>
                   <h3 className="mt-1.5 font-display text-base font-bold text-[#132A2E] group-hover:text-[#0F4C5C] transition-colors">
