@@ -22,7 +22,7 @@ export const HOME_FAQ: FaqItem[] = [
   },
   {
     q: "Quais são os planos do Aliplayer e como ocorre a ativação?",
-    a: "Oferecemos quatro planos com o mesmo acervo de 35.000+ canais e VOD: Mensal por R$35, Trimestral por R$90, Semestral por R$170 e Anual por R$280. Após pagar via Pix, cartão ou boleto no link oficial, o login é ativado em cerca de 5 minutos pelo WhatsApp.",
+    a: "Oferecemos quatro planos com o mesmo acervo de 35.000+ canais e VOD: Mensal por R$35, Trimestral por R$100, Semestral por R$170 e Anual por R$300. Após pagar via Pix, cartão ou boleto no link oficial, o login é ativado em cerca de 5 minutos pelo WhatsApp.",
   },
   {
     q: "Se eu tiver dificuldade para configurar, existe suporte humano?",

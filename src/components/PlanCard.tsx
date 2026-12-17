@@ -39,9 +39,9 @@ export const PLANS: Plan[] = [
   {
     id: "trimestral",
     name: "Trimestral",
-    price: "R$90",
+    price: "R$100",
     period: "3 meses de acesso",
-    monthlyNote: "Equivale a R$30/mês",
+    monthlyNote: "Equivale a R$33,33/mês",
     keyword: "Plano Trimestral Aliplayer",
   },
   {
@@ -55,9 +55,9 @@ export const PLANS: Plan[] = [
   {
     id: "anual",
     name: "Anual",
-    price: "R$280",
+    price: "R$300",
     period: "12 meses de acesso",
-    monthlyNote: "Equivale a R$23,33/mês • Economize 33%",
+    monthlyNote: "Equivale a R$25,00/mês • Economize 33%",
     keyword: "Plano Anual Aliplayer",
     featured: true,
     badge: "Melhor custo-benefício",

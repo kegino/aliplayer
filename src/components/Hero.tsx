@@ -20,7 +20,6 @@ export function Hero() {
         {/* Left 6 cols — Editorial Copy & Conversion */}
         <div className="lg:col-span-6">
           <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-[#D97706]/45 bg-white px-4 py-1.5 text-xs font-semibold tracking-wide text-[#9A5204] shadow-[0_6px_18px_-10px_rgba(217,119,6,0.35)]">
-            <span className="size-2 rounded-full bg-[#B45309]" aria-hidden="true" />
             Aliplayer Oficial • Código {ALIPLAYER_CODE} • Teste Grátis
           </div>
 
@@ -52,12 +51,7 @@ export function Hero() {
 
           {/* Editorial Social Proof */}
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-[#E6DFD3] pt-6">
-            <div className="flex items-center gap-1.5" aria-label="Avaliação 4,9 de 5 estrelas">
-              {Array.from({ length: 5 }).map((_, i) => (
-                <Star key={i} className="size-4 fill-[#D97706] text-[#D97706]" aria-hidden="true" />
-              ))}
-              <span className="ml-1 font-display text-base font-bold text-[#132A2E]">4,9/5</span>
-            </div>
+            
             <p className="text-sm text-[#4B6369]">
               Mais de <strong className="font-semibold text-[#132A2E]">6.100 instalações ativas</strong> no Aliplayer
             </p>

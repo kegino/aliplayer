@@ -9,8 +9,8 @@ import {
   Clock,
   Sparkles,
   Smartphone,
-  Tv,
-} from "lucide-react";
+  Tv
+        } from "lucide-react";
 import { canonicalUrl, pageMeta, SITE_URL } from "@/lib/seo";
 import { Hero } from "@/components/Hero";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -30,41 +30,41 @@ const FEATURE_TILES = [
   {
     icon: KeyRound,
     title: "Código Rápido 98653",
-    desc: "Ativação direta informando o código 98653 no WhatsApp, sem digitar endereços M3U longos no controle remoto.",
-  },
+    desc: "Ativação direta informando o código 98653 no WhatsApp, sem digitar endereços M3U longos no controle remoto."
+        },
   {
     icon: Film,
     title: "Cinema 4K & VOD",
-    desc: "Mais de 35.000 canais, lançamentos de cinema, séries completas, infantis, dublados, legendados e adulto (+18).",
-  },
+    desc: "Mais de 35.000 canais, lançamentos de cinema, séries completas, infantis, dublados, legendados e adulto (+18)."
+        },
   {
     icon: Trophy,
     title: "Esportes 60fps",
-    desc: "Futebol ao vivo, Brasileirão, Libertadores, Champions, UFC e F1 em servidores H265 estáveis nos horários de pico.",
-  },
+    desc: "Futebol ao vivo, Brasileirão, Libertadores, Champions, UFC e F1 em servidores H265 estáveis nos horários de pico."
+        },
   {
     icon: Headphones,
     title: "Suporte Humano WhatsApp",
-    desc: "Especialistas reais todos os dias para orientar instalação, ativação do Aliplayer e ajustes de qualidade na sua tela.",
-  },
+    desc: "Especialistas reais todos os dias para orientar instalação, ativação do Aliplayer e ajustes de qualidade na sua tela."
+        },
 ];
 
 const ACTIVATION_STEPS = [
   {
     num: "01",
     title: "Instale o Aliplayer",
-    desc: "Baixe o Aliplayer ou o player compatível na sua Smart TV Samsung, LG, Android TV, TV Box, Fire TV Stick ou celular.",
-  },
+    desc: "Baixe o Aliplayer ou o player compatível na sua Smart TV Samsung, LG, Android TV, TV Box, Fire TV Stick ou celular."
+        },
   {
     num: "02",
     title: `Informe o código ${ALIPLAYER_CODE} e peça seu acesso no WhatsApp`,
-    desc: "Chame nossa equipe no WhatsApp oficial, informe o código 98653 e receba seu login de teste grátis ou assinatura em até 5 minutos.",
-  },
+    desc: "Chame nossa equipe no WhatsApp oficial, informe o código 98653 e receba seu login de teste grátis ou assinatura em até 5 minutos."
+        },
   {
     num: "03",
     title: "Assista 35.000+ canais e filmes em 4K",
-    desc: "Insira o acesso no Aliplayer e aproveite canais ao vivo, esportes em 60fps, filmes e séries sem travamentos em H265.",
-  },
+    desc: "Insira o acesso no Aliplayer e aproveite canais ao vivo, esportes em 60fps, filmes e séries sem travamentos em H265."
+        },
 ];
 
 export const Route = createFileRoute("/")({
@@ -73,8 +73,8 @@ export const Route = createFileRoute("/")({
       title: TITLE,
       description: DESCRIPTION,
       path: "/",
-      image: "/og-image.webp",
-    }),
+      image: "/og-image.webp"
+        }),
     links: [
       { rel: "canonical", href: canonicalUrl("/") },
       { rel: "preload", as: "image", href: heroBg, fetchpriority: "high" } as any,
@@ -90,17 +90,11 @@ export const Route = createFileRoute("/")({
           brand: { "@type": "Brand", name: "Aliplayer" },
           description: DESCRIPTION,
           image: `${SITE_URL}/og-image.webp`,
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "4.9",
-            bestRating: "5",
-            reviewCount: "6120",
-          },
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "BRL",
             lowPrice: "35",
-            highPrice: "280",
+            highPrice: "300",
             offerCount: PLANS.length,
             url: `${SITE_URL}/planos`,
             availability: "https://schema.org/InStock",
@@ -110,11 +104,11 @@ export const Route = createFileRoute("/")({
               price: p.price.replace(/[^\d]/g, ""),
               priceCurrency: "BRL",
               url: `${SITE_URL}/planos`,
-              availability: "https://schema.org/InStock",
-            })),
-          },
-        }),
-      },
+              availability: "https://schema.org/InStock"
+        }))
+        }
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -123,10 +117,10 @@ export const Route = createFileRoute("/")({
           mainEntity: HOME_FAQ.map((f) => ({
             "@type": "Question",
             name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
+            acceptedAnswer: { "@type": "Answer", text: f.a }
+        }))
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -137,14 +131,14 @@ export const Route = createFileRoute("/")({
             "@type": "ListItem",
             position: i + 1,
             url: `${SITE_URL}/blog/${p.slug}`,
-            name: p.title,
-          })),
+            name: p.title
+        }))
+        })
+        },
+    ]
         }),
-      },
-    ],
-  }),
-  component: Index,
-});
+  component: Index
+        });
 
 function Index() {
   return (

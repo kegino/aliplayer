@@ -23,7 +23,7 @@ const STEPS = [
   {
     n: "03",
     t: "Teste grátis ou escolha seu plano",
-    d: "Você pode validar tudo em um teste gratuito ou já escolher entre os planos Mensal (R$35), Trimestral (R$90), Semestral (R$170) e Anual (R$280).",
+    d: "Você pode validar tudo em um teste gratuito ou já escolher entre os planos Mensal (R$35), Trimestral (R$100), Semestral (R$170) e Anual (R$300).",
   },
   {
     n: "04",

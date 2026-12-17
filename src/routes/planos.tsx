@@ -9,7 +9,7 @@ import { ALIPLAYER_CODE, CHECKOUT_URL } from "@/lib/whatsapp";
 
 const TITLE = "Planos Aliplayer — Assinatura a partir de R$35 com 35.000+ Canais 4K";
 const DESCRIPTION =
-  "Confira os planos oficiais Aliplayer: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. Código 98653, 35.000+ canais em 4K, filmes, séries e esportes.";
+  "Confira os planos oficiais Aliplayer: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. Código 98653, 35.000+ canais em 4K, filmes, séries e esportes.";
 
 export const Route = createFileRoute("/planos")({
   head: () => ({
